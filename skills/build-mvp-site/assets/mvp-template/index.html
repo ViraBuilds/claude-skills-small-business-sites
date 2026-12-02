@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    One-page small business site (MVP template).
+
+    This page renders from SITE_CONFIG at the top of script.js.
+    The template ships with FICTIONAL example content for a shop that
+    does not exist ("Forresters Barbers", Barnstaple). Replace every
+    example value before publishing for a real business.
+  -->
+  <title>One-page small business site — template</title>
+  <meta name="description" content="One-page site for a small business. Edit SITE_CONFIG at the top of script.js: name, tagline, services, prices, hours, address, phone, email, booking URL.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <noscript>
+    <p style="padding:16px;">This page needs JavaScript enabled — it is a single static page rendered from SITE_CONFIG in script.js.</p>
+  </noscript>
+
+  <header class="hero">
+    <h1 id="site-name"></h1>
+    <p class="tagline" id="site-tagline"></p>
+    <div class="hero-actions">
+      <a id="call-button" class="btn btn-primary" href="#">Call</a>
+      <a id="booking-link" class="btn btn-secondary" href="#contact">Book now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <h2 id="services-heading">Services &amp; prices</h2>
+      <ul class="price-list" id="services-list"></ul>
+    </section>
+
+    <section class="section" id="hours" aria-labelledby="hours-heading">
+      <h2 id="hours-heading">Opening hours</h2>
+      <dl class="hours-list" id="hours-list"></dl>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <p id="about-text"></p>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <ul class="contact-list">
+        <li><span class="contact-label">Call</span> <a id="contact-phone" href="#"></a></li>
+        <li><span class="contact-label">Email</span> <a id="contact-email" href="#"></a></li>
+        <li><span class="contact-label">Address</span> <span id="contact-address"></span></li>
+        <li><span class="contact-label">Map</span> <a id="contact-map" href="#">Open in Google Maps</a></li>
+        <li id="contact-booking-row" hidden><span class="contact-label">Book</span> <a id="contact-booking" href="#"></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p id="footer-name"></p>
+    <p class="footer-note">Prices and hours can change — check with the business before travelling.</p>
+    <p>&copy; <span id="footer-year"></span></p>
+  </footer>
+</body>
+</html>
